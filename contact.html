@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nocturne's Contact</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="assets/js/burguer.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="assets/images/logo.svg" /></a>
+        </div>
+        <button class="menu-toggle" id="nav-icon" type="button" aria-expanded="false" aria-controls="primary-navigation"
+            aria-label="Open menu">
+            <span></span><span></span><span></span>
+        </button>
+        <nav class="menu-default" id="primary-navigation">
+            <ul class="menu-default_list">
+                <li><a href="index.html" class="menu-link">Home</a></li>
+                <li><a href="team.html" class="menu-link">Team</a></li>
+                <li><a href="menu.html" class="menu-link">Menu</a></li>
+                <li><a href="contact.html" class="menu-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main class="contact">
+        <section class="contact-info">
+            <ul class="info-list">
+                <li>
+                    <h2>Address</h2>
+                    <h3>C. Mirador de la Luna, 18</h3>
+                    <h3>Granada, 18199, Spain</h3>
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3180.6958334694577!2d-3.57554172359032!3d37.13615084868885!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xd71e4c81d88a7a7%3A0x93cd018937d4a0b6!2sC.%20Mirador%20de%20la%20Luna%2C%2018199%2C%20Granada!5e0!3m2!1ses!2ses!4v1796286283754!5m2!1ses!2ses"></iframe>
+                </li>
+                <li>
+                    <h2>Telephone</h2>
+                    <h3>+34 958 000 000</h3>
+                </li>
+                <li>
+                    <h2>Email</h2>
+                    <h3>reservations@nocturne-granada.es</h3>
+                </li>
+                <li>
+                    <h2>Website</h2>
+                    <h3><a href="index.html">www.nocturne-granada.es</a></h3>
+                </li>
+            </ul>
+        </section>
+        <h2 class="section-title">Reservation Form</h2>
+        <section class="contact-schedule">
+            <h3 class="contact-date">Day</h3>
+            <h3 class="contact-dates">Opening hours</h3>
+            <p class="contact-dates">Monday</p>
+            <p class="contact-dates">Closed</p>
+            <p class="contact-dates">Tuesday – Thursday</p>
+            <p class="contact-dates">19:30 – 23:00</p>
+            <p class="contact-dates">Friday – Saturday</p>
+            <p class="contact-dates">19:30 – 23:30</p>
+            <p class="contact-dates">Sunday</p>
+            <p class="contact-dates">19:30 – 23:00</p>
+        </section>
+        <h3 class="last-reservation" id="reservation-form">Last reservation: 21:30</h3>
+        <section class="contact-reservation">
+            <form method="post" action="">
+                <label for="name">Full name</label>
+                <input id="name" name="name" placeholder="Name" type="text" required />
+                <label for="email">Email Adress</label>
+                <input id="email" name="email" placeholder="Email" type="email" required />
+                <label for="tel">Phone Number</label>
+                <input id="tel" name="tel" placeholder="Telephone" type="tel" required />
+                <label for="date">Reservation Date</label>
+                <input id="date" name="date" placeholder="Date" type="date" required />
+                <label for="time">Preferred Time</label>
+                <input id="time" name="time" placeholder="Time" type="time" required />
+                <label for="number">Number of Guests</label>
+                <input id="number" name="number" placeholder="Number" type="number" min="1" max="12" required />
+                <label for="menu-preference">Select menu</label>
+                <select id="menu-preference" name="menu-preference" required>
+                    <option value="">Not decided yet</option>
+                    <option value="nocturne">Nocturne — €125 per person</option>
+                    <option value="grand-nocturne">Grand Nocturne — €165 per person</option>
+                </select>
+                <div class="mensaje">
+                    <span>Dietary Requirements or Special Requests</span>
+                    <textarea name="Message" id="Message"
+                        placeholder="Please let us know about allergies, dietary restrictions or any special occasion you would like us to celebrate."></textarea>
+                </div>
+                <button class="submit" type="submit">SUBMIT RESERVATION</button>
+                <p>Our team will contact you to confirm your booking.</p>
+                <p>Please note that submitting a reservation request does not guarantee availability. Your booking is
+                    confirmed only after receiving confirmation from our team.</p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-column">
+            <p class="footer-title">EXPLORE</p>
+            <a href="index.html">Home</a>
+            <a href="team.html">Team</a>
+            <a href="menu.html">Menu</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-column">
+            <p class="footer-title">VISIT US</p>
+            <p>Calle de la Luna, 18</p>
+            <p>Granada, Spain</p>
+            <p>Tuesday – Sunday</p>
+        </div>
+        <div class="footer-column">
+            <p class="footer-title">GET IN TOUCH</p>
+            <p>Mail: reservations@nocturne-granada.es</p>
+            <p>Phone number: +34 958 000 000</p>
+        </div>
+        <div class="footer-column">
+            <p class="footer-title">FOLLOW US</p>
+            <a href="https://www.facebook.com/" class="social-media"><img src="assets/images/social-media-1.svg" /></a>
+            <a href="https://www.instagram.com/" class="social-media"><img src="assets/images/social-media-2.svg" /></a>
+            <a href="https://www.youtube.com/" class="social-media"><img src="assets/images/social-media-3.svg" /></a>
+            <a href="https://twitter.com/" class="social-media"><img src="assets/images/social-media-4.svg" /></a>
+        </div>
+        <div class="footer-column">
+            <p>© 2026 NOCTURNE Fine Dining. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>
